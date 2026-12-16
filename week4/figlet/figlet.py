@@ -17,4 +17,3 @@ figlet.setFont(font=font)
 text = input("Input: ")
 print("Output:")
 print(figlet.renderText(text))                         # vẽ chữ
-```
