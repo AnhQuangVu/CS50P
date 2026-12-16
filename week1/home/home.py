@@ -12,6 +12,6 @@ def home(input):
 def main():
     input_text = input("Enter your text: ")
     output_text = str(home(input_text))
-    print(output_text + "$")
+    print(f"${home(input_text)}")
 
 main()
