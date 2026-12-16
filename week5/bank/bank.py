@@ -11,8 +11,7 @@ def value(greeting):
 
 def main():
     input_text = input("Enter your text: ")
-    output_text = str(home(input_text))
-    print(f"${home(input_text)}")
+    print(f"${value(input_text)}")
 
 if __name__ == "__main__":
     main()
