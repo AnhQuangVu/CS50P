@@ -4,8 +4,8 @@ def einstein(m):
 
 
 def main():
-    mass = float(input("Enter mass in kilograms: "))
+    mass = int(input("Enter mass in kilograms: "))
     energy = einstein(mass)
-    print(f"The energy equivalent is {energy} joules.")
+    print(energy)
 
 main()
