@@ -1,7 +1,10 @@
 def to_twttr(text):
     """Convert text to Twitter style by removing vowels."""
     vowels = "aeiouAEIOU"
-    return ''.join(char for char in text if char not in vowels)
+    for char in text:
+        if char in vowels:
+            text = text.replace(char, "")
+    return text
 
 def main():
     input_text = input("Enter your text: ")
