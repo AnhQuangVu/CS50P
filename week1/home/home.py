@@ -1,0 +1,17 @@
+def home(input):
+    input = input.lower().strip()
+    pay = 0
+    if input == "hello":
+        pay = 0
+    elif input.startswith("h"):
+        pay = 20
+    else:
+        pay = 100
+    return pay
+
+def main():
+    input_text = input("Enter your text: ")
+    output_text = home(input_text)
+    print(output_text)
+
+main()
